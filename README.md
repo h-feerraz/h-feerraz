@@ -23,7 +23,6 @@ const henrique = {
   cargo: "Desenvolvedor Full Stack (Júnior)",
   agora: "Mila — assistente pessoal com IA no WhatsApp, em produção",
   estudando: "Análise e Desenvolvimento de Sistemas @ Uninove",
-  jeitoDeTrabalhar: ["teste antes de entregar", "decisões em ADRs", "Conventional Commits", "code review"],
   idiomas: { portugues: "nativo", ingles: "básico, em estudo" },
 };
 ```
@@ -67,7 +66,6 @@ Assistente pessoal com IA no WhatsApp, em produção, numa startup de IA.
 
 Finanças pessoais pelo Método de Fluxo de Caixa: projeta o saldo de cada dia dos próximos 12 meses para decidir melhor no presente.
 
-- Vocabulário do domínio e decisões em ADRs
 - Testes com Vitest
 
 <sub>Next.js · TypeScript · Tailwind CSS · shadcn/ui</sub>
