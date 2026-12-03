@@ -22,7 +22,7 @@
 const henrique = {
   cargo: "Desenvolvedor Full Stack (Júnior)",
   agora: "Mila — assistente pessoal com IA no WhatsApp, em produção",
-  estudando: "Análise e Desenvolvimento de Sistemas @ Uninove",
+  cursando: "Análise e Desenvolvimento de Sistemas @ Uninove",
   idiomas: { portugues: "nativo", ingles: "básico, em estudo" },
 };
 ```
